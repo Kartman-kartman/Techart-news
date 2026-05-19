@@ -1,14 +1,6 @@
 <?php
-// Подключаем файл с БД
 require 'config.php';
-
-// Сначала считаем, что пользователь на первой странице.
-// На пагинации с какой страницы начинаем
 $page = 1;
-
-
-// Потом проверяем, передали ли номер страницы в URL.
-// если убираю этот кусок - то при нажатии на пагинацию всегда будет первая страница!!!!!!!
 if (isset($_GET['page'])) {
     $page = (int) $_GET['page'];
 
@@ -16,27 +8,16 @@ if (isset($_GET['page'])) {
         $page = 1;
     }
 }
-// Считаем, с какой новости начинать вывод.
 $limit = 4;
-// высчитывает с какой новости начинать на какой странице
 $start = ($page - 1) * $limit;
-
 $countQuery = $pdo->query("SELECT COUNT(*) FROM news");
-
-// вызываем метод у обьекта (Это метод, который: берёт первое значение из первой строки результата)
 $totalNews = $countQuery->fetchColumn();
-
 $totalPages = ceil($totalNews / $limit);
-
 $latestQuery = $pdo->query("SELECT * FROM news ORDER BY date DESC LIMIT 1");
 $latest = $latestQuery->fetch(PDO::FETCH_ASSOC);
-
-// Берём 4 новости для текущей страницы.
 $newsQuery = $pdo->query("SELECT * FROM news ORDER BY date DESC LIMIT $limit OFFSET $start");
 $news = $newsQuery->fetchAll(PDO::FETCH_ASSOC);
 
-
-// Функция переводит дату из базы в красивый вид
 function formatDate($date)
 {
     $time = strtotime($date);
