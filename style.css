@@ -1,0 +1,264 @@
+* {
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+    color:#222;
+}
+
+body {
+    margin: 0;
+    background: #f5f5f5;
+    font-family: 'Open Sans', Arial, sans-serif;
+    color: #222;
+    line-height: 1.5;
+}
+
+.page {
+    max-width: 1280px;
+    margin: 0 auto;
+    background: #fff;
+    min-height: 100vh;
+}
+
+.header {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    padding: 0 130px;
+}
+
+.main_text {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+    font-size: 64px;
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 15px;
+    color: #333;
+}
+
+.logo-icon {
+    top:40px;
+    left:200px;
+    width: 93px;
+    height: 66px;
+    background-image: url('../../images/logo1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.logo-text {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 28px;
+    line-height: 132%;
+    color: #2C145E;
+    font-weight: 400;
+}
+
+.hero {
+    height: 390px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.35);
+}
+
+.breadcrumbs {
+    color:#888;
+}
+
+.hero-content {
+    position: relative;
+    color: #fff;
+    padding-left: 130px;
+}
+
+.hero h1 {
+    font-size: 64px;
+    margin: 0 0 20px;
+    font-weight: 600;
+}
+
+.content {
+    padding: 42px 130px 70px;
+}
+
+.content h2 {
+    font-size: 42px;
+    margin: 0 0 45px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 58px 90px;
+}
+
+.news-card .date {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #f1f2f5;
+    border-radius: 20px;
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+.news-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.news-card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.news-card h3 {
+    font-size: 32px;
+    line-height: 1.25;
+    margin: 0 0 18px;
+}
+
+.news-card:first-child h3 {
+    color: #8b0b4f;
+}
+
+.announce {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    border: 1px solid #8b0b4f;
+    color: #8b0b4f;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.btn:hover {
+    background: #8b0b4f;
+    color: #fff;
+}
+
+.pagination {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 60px;
+}
+
+.pagination a {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #8b0b4f;
+    color: #8b0b4f;
+    border-radius: 50%;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.pagination a.active {
+    background: #8b0b4f;
+    color: #fff;
+}
+
+.pagination .next {
+    width: 64px;
+    border-radius: 30px;
+}
+
+.footer {
+    margin: 0 130px;
+    padding: 35px 0;
+    border-top: 1px solid #ddd;
+    font-size: 20px;
+    color: #333;
+}
+
+    .logo {
+    text-decoration: none;
+}
+
+.detail{
+padding:60px 120px 80px;
+}
+
+.detail h1{
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+font-size:64px;
+margin:0 0 30px;
+line-height:1.1;
+}
+
+.detail .date{
+display:inline-block;
+padding:6px 14px;
+background:#f2f2f2;
+border-radius:20px;
+margin-bottom:40px;
+font-size:13px;
+color:#777;
+}
+
+.detail-grid{
+display:grid;
+grid-template-columns: 1fr 1fr;
+gap:20px;
+align-items:start;
+}
+
+.detail-left{
+max-width:560px;
+}
+
+.lead{
+color:#8b0b4f;
+font-size:36px;
+font-weight:700;
+line-height:1.2;
+margin-bottom:35px;
+}
+
+.content-text{
+font-size:17px;
+line-height:1.75;
+}
+
+.detail-right img{
+display:block;
+width:100%;
+height:auto;
+object-fit:contain;
+}
+
+.back{
+margin-top:30px;
+display:inline-block;
+}
