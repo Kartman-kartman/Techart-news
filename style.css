@@ -22,10 +22,10 @@ body {
 }
 
 .header {
-    height: 76px;
     display: flex;
     align-items: center;
     padding: 0 130px;
+    border-bottom: 1px solid #ddd;
 }
 
 .main_text {
@@ -39,6 +39,8 @@ body {
     display: flex;
     align-items: center;
     gap: 12px;
+    margin-bottom: 50px;
+    margin-top: 50px;
     text-transform: uppercase;
     font-weight: 700;
     font-size: 15px;
@@ -65,8 +67,8 @@ body {
 }
 
 .hero {
-    height: 390px;
     background-size: cover;
+    height: 646px;
     background-position: center;
     position: relative;
     display: flex;
@@ -82,6 +84,7 @@ body {
 
 .breadcrumbs {
     color:#888;
+    margin-bottom:50px;
 }
 
 .hero-content {
@@ -113,6 +116,7 @@ body {
 
 .news-card .date {
     display: inline-block;
+    width: fit-content;
     padding: 6px 12px;
     background: #f1f2f5;
     border-radius: 20px;
@@ -201,64 +205,64 @@ body {
     color: #333;
 }
 
-    .logo {
+.logo {
     text-decoration: none;
 }
 
 .detail{
-padding:60px 120px 80px;
+    padding: 60px 120px 80px;
 }
 
-.detail h1{
-  font-family: 'Open Sans', sans-serif;
-  font-weight: 600;
-font-size:64px;
-margin:0 0 30px;
-line-height:1.1;
+.detail h1 {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+    font-size: 64px;
+    margin: 0 0 30px;
+    line-height: 1.1;
 }
 
-.detail .date{
-display:inline-block;
-padding:6px 14px;
-background:#f2f2f2;
-border-radius:20px;
-margin-bottom:40px;
-font-size:13px;
-color:#777;
+.detail .date {
+    display: inline-block;
+    padding: 6px 14px;
+    background:#f2f2f2;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    font-size: 13px;
+    color:#777;
 }
 
-.detail-grid{
-display:grid;
-grid-template-columns: 1fr 1fr;
-gap:20px;
-align-items:start;
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
 }
 
 .detail-left{
-max-width:560px;
+    max-width: 560px;
 }
 
 .lead{
-color:#8b0b4f;
-font-size:36px;
-font-weight:700;
-line-height:1.2;
-margin-bottom:35px;
+    color:#8b0b4f;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 35px;
 }
 
 .content-text{
-font-size:17px;
-line-height:1.75;
+    font-size: 17px;
+    line-height: 1.75;
 }
 
 .detail-right img{
-display:block;
-width:100%;
-height:auto;
-object-fit:contain;
-}
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    }
 
 .back{
-margin-top:30px;
-display:inline-block;
+    margin-top: 30px;
+    display: inline-block;
 }
